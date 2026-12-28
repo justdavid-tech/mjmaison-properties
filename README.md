@@ -1,4 +1,4 @@
-# BHOS Properties
+# MJMaison Properties
 Needs Node 18+ (20+ recommended).
 
     npm install

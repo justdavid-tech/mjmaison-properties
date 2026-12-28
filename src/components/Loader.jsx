@@ -27,10 +27,10 @@ document.body.style.overflow=prevOverflow
 
 return <AnimatePresence>
 {show&&<motion.div
-key="bhos-loader"
+key="mjmaison-loader"
 role="status"
 aria-live="polite"
-aria-label="Loading Mathadex Properties"
+aria-label="Loading MJMaison Properties"
 initial={{opacity:1}}
 exit={{opacity:0}}
 transition={{duration:reduce?0.2:0.55,ease:'easeInOut'}}
@@ -38,7 +38,7 @@ className="fixed inset-0 z-50 flex flex-col items-center justify-center bg-navy 
 >
 <div className="flex w-full max-w-xs flex-col items-center text-center">
 <div className="mb-8 flex size-24 items-center justify-center text-2xl">
-<div className="bhos-loader" aria-hidden="true"/>
+<div className="mjmaison-loader" aria-hidden="true"/>
 </div>
 
 <motion.p
@@ -47,7 +47,7 @@ animate={{opacity:1,y:0}}
 transition={{duration:0.6,delay:reduce?0:0.2}}
 className="font-serif text-3xl tracking-wide text-ivory"
 >
-Mathadex Properties
+MJMaison Properties
 </motion.p>
 
 <motion.p

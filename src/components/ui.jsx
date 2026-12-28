@@ -3,7 +3,7 @@ import {MessageCircle} from 'lucide-react'
 import {company} from '../data/company'
 import Modal from './Modal'
 import EnquiryWizard from './EnquiryWizard'
-export function usePage(title,description){useEffect(()=>{const t=`${title} | Mathadex Properties`;document.title=t
+export function usePage(title,description){useEffect(()=>{const t=`${title} | MJMaison Properties`;document.title=t
 for(const [s,v] of [['meta[name="description"]',description],['meta[property="og:description"]',description],['meta[property="og:title"]',t]])document.querySelector(s)?.setAttribute('content',v||t)
 for(const s of ['meta[name="twitter:title"]','meta[name="twitter:description"]'])document.querySelector(s)?.setAttribute('content',s.includes('title')?t:description||t)
 let link=document.querySelector('link[rel="canonical"]');if(!link){link=Object.assign(document.createElement('link'),{rel:'canonical'});document.head.append(link)}link.href=location.origin+location.pathname},[title,description])}

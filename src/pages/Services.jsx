@@ -40,7 +40,7 @@ const faqs=[['Do I need a budget before we talk?','A rough range helps, but you 
 const WhatsApp=({className='btn'})=><WhatsAppButton className={className}/>
 
 export default function Services(){
-useEffect(()=>{document.title='Services | Mathadex Properties';document.querySelector('meta[name="description"]')?.setAttribute('content','Property sales, investment advisory, land acquisition and consultation from Mathadex Properties.')},[])
+useEffect(()=>{document.title='Services | MJMaison Properties';document.querySelector('meta[name="description"]')?.setAttribute('content','Property sales, investment advisory, land acquisition, shortlet apartments in Lagos and consultation from MJMaison Properties.')},[])
 return <>
 <section className="relative overflow-hidden bg-navy text-ivory">
 <div className="wrap grid items-center gap-12 py-16 md:grid-cols-2 md:py-24">

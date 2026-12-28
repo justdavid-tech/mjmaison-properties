@@ -43,7 +43,7 @@ return <label key={k} className="text-sm font-bold text-navy">{l}
 :<input type={t} required={['title','name','price'].includes(k)} {...c}/>}</label>})}
 <label><input type="checkbox" checked={pub} onChange={e=>setPub(e.target.checked)}/> Published (visible on the website)</label>
 <div className="flex gap-3"><button className="btn" disabled={busy}>Save</button><button type="button" className="btn-line" onClick={done}>Cancel</button></div><p role="status">{msg}</p></form>}
-export default function Dashboard(){usePage('Dashboard','Private BHOS Properties content manager.')
+export default function Dashboard(){usePage('Dashboard','Private MJMaison Properties content manager.')
 const [session,setSession]=useState(null),[kind,setKind]=useState('listing'),[rows,setRows]=useState([]),[edit,setEdit]=useState(null),[msg,setMsg]=useState('')
 useEffect(()=>{const m=Object.assign(document.createElement('meta'),{name:'robots',content:'noindex'});document.head.append(m)
 const sub=supabase?.auth.onAuthStateChange((_,s)=>setSession(s)).data.subscription;return()=>{m.remove();sub?.unsubscribe()}},[])

@@ -11,20 +11,20 @@
 From Uiverse.io by SchawnnahJ - https://uiverse.io/SchawnnahJ/tough-baboon-87
 MIT License, Copyright (c) SchawnnahJ
 */
-.bhos-loader{position:relative;width:2.5em;height:2.5em;transform:rotate(165deg)}
-.bhos-loader:before,.bhos-loader:after{content:"";position:absolute;top:50%;left:50%;display:block;width:0.5em;height:0.5em;border-radius:0.25em;transform:translate(-50%,-50%)}
-.bhos-loader:before{animation:bhosLoaderBefore 2s infinite}
-.bhos-loader:after{animation:bhosLoaderAfter 2s infinite}
-@keyframes bhosLoaderBefore{
+.mjmaison-loader{position:relative;width:2.5em;height:2.5em;transform:rotate(165deg)}
+.mjmaison-loader:before,.mjmaison-loader:after{content:"";position:absolute;top:50%;left:50%;display:block;width:0.5em;height:0.5em;border-radius:0.25em;transform:translate(-50%,-50%)}
+.mjmaison-loader:before{animation:mjmaisonLoaderBefore 2s infinite}
+.mjmaison-loader:after{animation:mjmaisonLoaderAfter 2s infinite}
+@keyframes mjmaisonLoaderBefore{
 0%{width:0.5em;box-shadow:1em -0.5em rgba(196,240,130,0.9),-1em 0.5em rgba(46,107,58,0.95)}
 35%{width:2.5em;box-shadow:0 -0.5em rgba(196,240,130,0.9),0 0.5em rgba(46,107,58,0.95)}
 70%{width:0.5em;box-shadow:-1em -0.5em rgba(196,240,130,0.9),1em 0.5em rgba(46,107,58,0.95)}
 100%{box-shadow:1em -0.5em rgba(196,240,130,0.9),-1em 0.5em rgba(46,107,58,0.95)}
 }
-@keyframes bhosLoaderAfter{
+@keyframes mjmaisonLoaderAfter{
 0%{height:0.5em;box-shadow:0.5em 1em rgba(248,248,243,0.85),-0.5em -1em rgba(196,240,130,0.5)}
 35%{height:2.5em;box-shadow:0.5em 0 rgba(248,248,243,0.85),-0.5em 0 rgba(196,240,130,0.5)}
 70%{height:0.5em;box-shadow:0.5em -1em rgba(248,248,243,0.85),-0.5em 1em rgba(196,240,130,0.5)}
 100%{box-shadow:0.5em 1em rgba(248,248,243,0.85),-0.5em -1em rgba(196,240,130,0.5)}
 }
-@media (prefers-reduced-motion:reduce){.bhos-loader:before,.bhos-loader:after{animation:none;width:0.5em;height:0.5em}.bhos-loader:before{box-shadow:1em -0.5em rgba(196,240,130,0.9),-1em 0.5em rgba(46,107,58,0.95)}.bhos-loader:after{box-shadow:0.5em 1em rgba(248,248,243,0.85),-0.5em -1em rgba(196,240,130,0.5)}}
+@media (prefers-reduced-motion:reduce){.mjmaison-loader:before,.mjmaison-loader:after{animation:none;width:0.5em;height:0.5em}.mjmaison-loader:before{box-shadow:1em -0.5em rgba(196,240,130,0.9),-1em 0.5em rgba(46,107,58,0.95)}.mjmaison-loader:after{box-shadow:0.5em 1em rgba(248,248,243,0.85),-0.5em -1em rgba(196,240,130,0.5)}}
